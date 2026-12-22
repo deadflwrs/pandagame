@@ -1,0 +1,17 @@
+{
+	"base": 1,
+	"build": 2,
+	"files": {
+		"Windows": {
+			"file": "win_2.box",
+			"signature": "S8el5HGykrVOxrvYpPVjKNILmX/EdK+cgTvxlr6iMnHPjL1pDW23uT6Oya+s6vAVDr92Bq1jmXg/TG4rfjbys0EgvvPLI4eL4vLqFf/HYRXDGbsJSL+m0Sp/KIysWM3VU8dwhQApmd6rL2YXRg9bThevoBWLn3t/bApsCt0SdZVI5SeJ7+RqPvte/DJWwhoMHMrM4bwOa7hXPSIHu6IggRmQcr1pqGkPugH8dVEyqhTMG7DXp3lAs7STzKTp3eM+K7jsopPC9Rv/RBUlf1JVJ+z6KreIO9/xq0v9aNaVFa08/Fc9lJ9Jk2MpWDBgxPy9zIMSzKc1sxKIyaFK+mnp+8uetji/Jg/C6zcQmKTWZCee8B+Ok6DYn7nuOVZMgcLuYFtw0IGP/Syw0b1SeTsdSXhnluXZ1kahMRG+HLyfLfupgf4c+z2oc3BdIxAfKZqCLXeUHOAy4JiH99xBcfLQbUkvHQ5mfHAHY6lDGLjEey1Ui6vPzET1F1ShFfuiBHe9",
+			"size": 5125324
+		},
+		"macOS": {
+			"file": "mac_2.box",
+			"signature": "v2w+0lAjGrCD6HiMORan+ncvkMkKeXEyjjtPgeFyf9hIwawg8iTTLrLzWD8wCQqPOxxXXV+axPzwW1dmy2q3FC8+HM0ZpafzU5fnhVNrxXlOqLK+e/2XRSGeMfvh8CmItSNy4ioCExkVYdjKrTyrFDTlsYJ00njLAfF3VrqGLbSdFmnYnktaXeQIwgPNl3JzT3R2KEWa6D4eJv7/j21gt7s+ClE0B4jW6DzAib/jrWsErUIsLDSVssjfngO0GVdlti+HYLtEcHaoRvoh5dzzLbZSwnfC506vU+Rzc0FFvcfqS84hJI2zE0FXgv+NIqHQ3AbboEBQAOWdytQfL6+YDpUaDD3fg3eFtwLginjPdkvCr/+TmBENuykxQxrqnDbxa6tDU53iAROtDtHmzFMPOTnG3sH6sa1iF981xGUXi6xpOg9wwSlfgBPbLevFWVlwIXx49fOZAfPrnXxsGbOcN6WtwaGDECzln+RMWF3C+ZEjThEIla72dDDc0/mRgmG7",
+			"size": 5125324
+		}
+	},
+	"notes": "Pierwsza aktualizacja"
+}
